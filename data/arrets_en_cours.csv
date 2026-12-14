@@ -1,5 +1,6 @@
 trip_id;numero_train;destination;stop_sequence;gare;arrival_time;arrival_delay_sec;departure_time;departure_delay_sec;derniere_maj
-OCESN864001F;;;-1;La Rochelle Porte Dauphine;;;2026-12-14 05:40:00;0.0;2026-12-14 05:10:54
-OCESN864750F;;;-1;La Rochelle Porte Dauphine;2026-12-14 06:56:00;0.0;;;2026-12-14 05:10:54
-OCESN864000F;;;-1;La Rochelle Porte Dauphine;2026-12-14 06:28:00;0.0;;;2026-12-14 05:10:54
-OCESN864623F;;;-1;La Rochelle Porte Dauphine;;;2026-12-14 06:03:00;0.0;2026-12-14 05:10:54
+OCESN864001F;;;-1;La Rochelle Porte Dauphine;;;2026-12-14 05:40:00;0.0;2026-12-14 05:15:55
+OCESN864750F;;;-1;La Rochelle Porte Dauphine;2026-12-14 06:56:00;0.0;;;2026-12-14 05:15:55
+OCESN864000F;;;-1;La Rochelle Porte Dauphine;2026-12-14 06:28:00;0.0;;;2026-12-14 05:15:55
+OCESN864623F;;;-1;La Rochelle Porte Dauphine;;;2026-12-14 06:03:00;0.0;2026-12-14 05:15:55
+OCESN864622F;;;-1;La Rochelle Porte Dauphine;2026-12-14 08:21:00;0.0;;;2026-12-14 05:15:55
