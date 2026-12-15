@@ -1,2 +1,1 @@
 trip_id;numero_train;destination;stop_sequence;gare;arrival_time;arrival_delay_sec;departure_time;departure_delay_sec;derniere_maj
-OCESN8303F1187_F:OUI:FR:Line::B5CF3630-53A0-4E1C-BF67-9B0EC6B69C5E::87391003:87571000:4:1342:20270424;;8303;-1;Paris Montparnasse Hall 1 - 2;;;2026-12-15 12:24:00;0.0;2026-12-15 13:45:58
