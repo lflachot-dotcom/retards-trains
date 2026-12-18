@@ -1,0 +1,4 @@
+trip_id;numero_train;destination;stop_sequence;gare;arrival_time;departure_time;derniere_maj;heure_detection_fin_trajet;arrival_delay_min;departure_delay_min
+OCESN8201F1187_F:OUI:FR:Line::145aae45-17eb-45b5-b5b4-facb8b6490f3::87571000:87581009:4:803:20261218;;8201;-1;Poitiers;2026-12-18 06:41:00;2026-12-18 06:44:00;2026-12-18 08:10:55;2026-12-18 08:40:55;0;0
+OCESN8201F1187_F:OUI:FR:Line::145aae45-17eb-45b5-b5b4-facb8b6490f3::87571000:87581009:4:803:20261218;;8201;-1;Angoulême;2026-12-18 07:23:00;2026-12-18 07:31:00;2026-12-18 08:10:55;2026-12-18 08:40:55;0;5
+OCESN8201F1187_F:OUI:FR:Line::145aae45-17eb-45b5-b5b4-facb8b6490f3::87571000:87581009:4:803:20261218;;8201;-1;Bordeaux Saint-Jean;2026-12-18 08:08:00;;2026-12-18 08:10:55;2026-12-18 08:40:55;5;
