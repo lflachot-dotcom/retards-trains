@@ -1,0 +1,3 @@
+trip_id;numero_train;destination;stop_sequence;gare;arrival_time;departure_time;derniere_maj;heure_detection_fin_trajet;arrival_delay_min;departure_delay_min
+OCESN8350F1187_F:OUI:FR:Line::1C59DA64-5D12-4600-9092-4E99FCBFAC7A::87575001:87391003:3:654:20270322;;8350;-1;Poitiers;;2026-12-28 05:18:00;2026-12-28 06:55:48;2026-12-28 07:25:50;;0
+OCESN8350F1187_F:OUI:FR:Line::1C59DA64-5D12-4600-9092-4E99FCBFAC7A::87575001:87391003:3:654:20270322;;8350;-1;Paris Montparnasse Hall 1 - 2;2026-12-28 06:59:00;;2026-12-28 06:55:48;2026-12-28 07:25:50;5;
